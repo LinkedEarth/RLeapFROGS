@@ -60,5 +60,8 @@
         "type": "git",
         "url": "https://LinkedEarth.github.io/LeapFROGS/"
     },
-    "bugs": "https://LinkedEarth.github.io/LeapFROGS/issues"
+    "bugs": "https://LinkedEarth.github.io/LeapFROGS/issues",
+    "overrides": {
+        "websocket-driver": "^0.8.3"
+    }
 }
